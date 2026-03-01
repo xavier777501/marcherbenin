@@ -1,0 +1,5 @@
+# Fichiers à ignorer
+*.md
+*.log
+.DS_Store
+Thumbs.db

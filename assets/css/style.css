@@ -1,0 +1,55 @@
+/* Palette de couleurs inspirée du drapeau du Bénin */
+:root {
+    --benin-green: #008751;
+    --benin-yellow: #fcd116;
+    --benin-red: #e8112d;
+}
+
+.main-header {
+    background: linear-gradient(135deg, var(--benin-green) 0%, #006b40 100%) !important;
+    border-bottom: 5px solid var(--benin-yellow);
+}
+
+.btn-primary {
+    background-color: var(--benin-green);
+    border-color: var(--benin-green);
+}
+
+.btn-primary:hover {
+    background-color: #006b40;
+    border-color: #006b40;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 12px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.form-container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.text-primary-custom {
+    color: var(--benin-green);
+}
+
+.badge-capacity {
+    background-color: var(--benin-yellow);
+    color: #333;
+}
